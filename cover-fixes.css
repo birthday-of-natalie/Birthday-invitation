@@ -1,0 +1,33 @@
+/* Personalised cover treatment and accessible title contrast. */
+.opening {
+  background: #2a1b31 !important;
+  overflow: hidden;
+}
+
+.opening::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(34, 20, 40, .28), rgba(47, 28, 55, .74)),
+    url('assets/natalie-red-dress.png') center 42% / cover no-repeat;
+  filter: saturate(.78);
+}
+
+.opening-glow { z-index: 1 !important; }
+.opening-content { z-index: 2 !important; text-shadow: 0 2px 18px #24182dcc; }
+.opening h1 { line-height: .84 !important; }
+.opening h1 em {
+  display: block !important;
+  margin-top: .48em !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: .2em !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  letter-spacing: .34em !important;
+  text-transform: uppercase !important;
+  color: #ffe6e8 !important;
+  text-shadow: 0 2px 12px #211124;
+}
+.opening-copy { opacity: .9 !important; }
+.open-button { border-color: #e9c77d !important; background: #ffffff18 !important; }

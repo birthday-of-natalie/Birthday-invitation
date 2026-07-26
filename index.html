@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#402b49" />
+    <meta name="description" content="You are warmly invited to celebrate Natalie Kensi Meluha's first birthday." />
+    <meta property="og:title" content="Natalie Kensi Meluha turns one ✦" />
+    <meta property="og:description" content="Join us for Nannu's magical first birthday celebration on 15 August." />
+    <meta property="og:image" content="assets/natalie-garden.png" />
+    <title>Natalie turns one ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="cover-fixes.css" />
+  </head>
+  <body>
+    <div class="opening" id="opening" role="dialog" aria-modal="true" aria-label="Open invitation">
+      <div class="opening-glow"></div><div class="sparkles opening-sparkles"></div>
+      <div class="opening-content">
+        <p class="eyebrow">A LITTLE CELEBRATION</p>
+        <div class="seal">N<span>1</span></div>
+        <h1>Natalie<br><em>turns one</em></h1>
+        <p class="opening-copy">A day wrapped in love, wonder<br>and a little bit of magic.</p>
+        <button class="open-button" id="openButton"><span>Tap to open</span><i>✦</i></button>
+      </div>
+    </div>
+
+    <button class="sound-button" id="soundButton" aria-label="Play background music"><span class="sound-icon">♩</span><span class="sound-label">Music</span></button>
+    <audio id="music" loop preload="metadata"><source src="assets/sailor-song.mp3" type="audio/mpeg"></audio>
+    <div class="ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <main id="invitation">
+      <section class="hero section">
+        <div class="hero-photo"><img src="assets/natalie-red-dress.png" alt="Natalie in her red birthday dress" /><div class="photo-halo"></div></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">OUR LITTLE PRINCESS</p>
+          <p class="script">is turning</p>
+          <h2>ONE</h2>
+          <h3>Natalie Kensi<br>Meluha</h3>
+          <p class="nickname">affectionately, <em>Nannu</em></p>
+        </div>
+        <a class="scroll-cue" href="#welcome"><span>Scroll to discover</span><b></b></a>
+      </section>
+
+      <section class="welcome section" id="welcome">
+        <span class="corner-star">✦</span>
+        <p class="eyebrow reveal">WITH JOY IN OUR HEARTS</p>
+        <h2 class="display reveal">One whole year<br>of <em>magic.</em></h2>
+        <p class="prose reveal">Our darling Natalie has filled our days with the sweetest smiles and the happiest little moments. Please join us as we celebrate the beautiful first chapter of her story.</p>
+        <div class="small-photo reveal"><img src="assets/natalie-white.jpeg" alt="Natalie smiling in white" /></div>
+      </section>
+
+      <section class="countdown section">
+        <p class="eyebrow reveal">THE COUNTDOWN IS ON</p>
+        <h2 class="display reveal">Until we celebrate</h2>
+        <div class="timer reveal" aria-label="Countdown to 15 August 2026">
+          <div><strong id="days">00</strong><span>days</span></div><i></i>
+          <div><strong id="hours">00</strong><span>hours</span></div><i></i>
+          <div><strong id="minutes">00</strong><span>mins</span></div><i></i>
+          <div><strong id="seconds">00</strong><span>secs</span></div>
+        </div>
+      </section>
+
+      <section class="details section" id="details">
+        <div class="details-glass reveal">
+          <p class="eyebrow">SAVE THE DATE</p>
+          <h2 class="display">August <em>15</em></h2>
+          <div class="date-line"><span>Saturday</span><b></b><span>2026</span></div>
+          <div class="detail-list">
+            <div><span class="detail-icon">◷</span><p><b>6:30 PM – 10:30 PM</b><small>An evening of sweet celebration</small></p></div>
+            <div><span class="detail-icon">⌖</span><p><b>Navaruchi Restaurant</b><small>Ilford, London IG1 1BH</small></p></div>
+          </div>
+          <a class="map-button" target="_blank" rel="noopener" href="https://maps.app.goo.gl/BLiDym4gP16wyXRT9"><span>Find us on Google Maps</span><i>↗</i></a>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <p class="eyebrow reveal">A LITTLE GLIMPSE OF LOVE</p>
+        <h2 class="display reveal">Made of<br><em>beautiful moments.</em></h2>
+        <div class="gallery-grid">
+          <figure class="gallery-card tall reveal"><img src="assets/natalie-christmas.png" alt="Natalie smiling in festive clothes" /><figcaption>Our little ray of sunshine</figcaption></figure>
+          <figure class="gallery-card wide reveal"><img src="assets/natalie-yellow.jpeg" alt="Natalie smiling in a yellow outfit" /><figcaption>Sunshine smiles</figcaption></figure>
+          <figure class="gallery-card square reveal"><img src="assets/natalie-garden.png" alt="Natalie in her garden" /><figcaption>One in a million</figcaption></figure>
+          <figure class="gallery-card wide reveal"><img src="assets/natalie-stroller.jpg" alt="Natalie enjoying a walk among wildflowers" /><figcaption>Little adventures</figcaption></figure>
+          <figure class="gallery-card square reveal"><img src="assets/natalie-white.jpeg" alt="Natalie smiling in white" /><figcaption>Pure joy</figcaption></figure>
+          <figure class="gallery-card tall reveal"><img src="assets/natalie-red-dress.png" alt="Natalie in her red dress" /><figcaption>Our birthday girl</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="closing section">
+        <div class="closing-photo"><img src="assets/natalie-christmas-new.jpeg" alt="Natalie in her Christmas outfit" /></div>
+        <div class="closing-copy reveal"><p class="script">with love,</p><h2>The Meluha<br>Family</h2><p>We cannot wait to make more memories with you.</p><span>✦</span></div>
+      </section>
+    </main>
+    <div id="confetti" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
